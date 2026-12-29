@@ -2,3 +2,9 @@
 Thumbs.db
 node_modules/
 .env
+
+# Keep local environment files out of Git
+.env.*
+!.env.example
+!.env.sample
+!.env.template

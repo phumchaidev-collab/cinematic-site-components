@@ -22,3 +22,5 @@ A library of 30 cinematic website modules. Each is a standalone single-file HTML
 ## Attribution
 
 Created by Jay from RoboLabs. Learn more at [RoboNuggets](https://robonuggets.com)
+
+@AGENTS.md
